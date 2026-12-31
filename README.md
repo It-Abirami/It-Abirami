@@ -1,44 +1,50 @@
 
 # Hi, I'm Abirami 👋
 
-### Python Developer | Business Automation | Data & Analytics
+### Full Stack Developer | Python Developer | Business Automation | Data & Analytics
 
-I build practical applications and automation tools that simplify business workflows, reduce repetitive tasks, and improve operational efficiency.
+I build web applications, business automation tools, and data-driven solutions that simplify workflows, reduce repetitive tasks, and improve operational efficiency.
 
-My focus is on Python application development, Excel automation, ERP reporting, data processing, and building solutions for real-world business challenges.
+My focus is on full-stack application development, Python programming, frontend development, database management, Excel automation, ERP reporting, and workflow automation. I enjoy transforming manual business processes into practical, user-friendly digital solutions.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-### Languages
+### Programming Languages
 - Python
 - JavaScript
-- HTML5
-- CSS3
+- PowerShell
 
-### Backend & Application Development
+### Backend Development
 - Flask
 - REST API Integration
 
-### Data Processing & Analytics
-- Pandas
-- OpenPyXL
-- Excel Automation
-- Data Cleaning
-- Data Analysis
-- SQL
-
-### Frontend
-- HTML
-- CSS
+### Frontend Development
+- HTML5
+- CSS3
 - JavaScript
-- Chart.js
 
-### Tools & Version Control
+### Data & Database
+- SQL
+- Excel
+- Advanced Excel
+- Data Cleaning
+- Data Processing
+- Data Analysis
+
+### Automation
+- Excel Automation
+- ERP Report Automation
+- Business Process Automation
+- Windows System Automation
+- Workflow Automation
+
+### Tools & Development Environment
 - Git
 - GitHub
 - Visual Studio Code
+- Windows
 
 ---
 
@@ -51,8 +57,9 @@ My focus is on Python application development, Excel automation, ERP reporting, 
 
 ## 🚀 Areas of Interest
 
+- Full Stack Web Development
+- Python Application Development
 - Business Process Automation
-- Python Development
 - ERP Report Automation
 - Excel Automation
 - Data Analytics
@@ -63,11 +70,11 @@ My focus is on Python application development, Excel automation, ERP reporting, 
 
 ## 📌 What I Do
 
+- Develop web applications using Python and Flask.
+- Build practical frontend and backend solutions.
 - Transform manual processes into automated workflows.
-- Develop practical Python applications.
 - Automate Excel-based reporting.
 - Process and analyse business data.
-- Build dashboards for better decision-making.
 - Develop solutions that improve business efficiency.
 
 ---
@@ -80,3 +87,6 @@ My focus is on Python application development, Excel automation, ERP reporting, 
 ---
 
 *Learning, building, and automating one practical solution at a time.*
+
+
+
